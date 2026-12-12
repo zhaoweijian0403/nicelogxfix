@@ -1,0 +1,315 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0EE01639D2DE02A1777EC5FA = {
+			isa = PBXBuildFile;
+			fileRef = E81B40C7B43649F3D6038CA2;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0E076794DEB653A3CD9FC0A4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.h;
+			path = substrate.h;
+			sourceTree = "<group>";
+		};
+		C121E8E563F5C7762B8DFDFF = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.text-based-dylib-definition";
+			path = libsubstrate.tbd;
+			sourceTree = "<group>";
+		};
+		CE313A13B7DC640A646BEDAD = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "luros-project.json";
+			sourceTree = "<group>";
+		};
+		E32F46372E0AA984376A89EB = {
+			isa = PBXFileReference;
+			explicitFileType = "compiled.mach-o.dylib";
+			includeInIndex = 0;
+			path = NiceLogXFix.dylib;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		E81B40C7B43649F3D6038CA2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.c.objc;
+			path = Tweak.m;
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE4077682523C82733815DC6 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1238C9583F06CF15F9FBF332 = {
+			isa = PBXGroup;
+			children = (
+				2A3A71DCBD7A143D3D2D1E32 /* support */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		2A3A71DCBD7A143D3D2D1E32 = {
+			isa = PBXGroup;
+			children = (
+				975CC9E0C731AF56F5771A11 /* include */,
+				ABA2F2C316CB42C5BC01B36C /* lib */,
+			);
+			path = support;
+			sourceTree = "<group>";
+		};
+		3835FA7220F4688D9884D792 = {
+			isa = PBXGroup;
+			children = (
+				1238C9583F06CF15F9FBF332 /* Support */,
+			);
+			path = Xcode;
+			sourceTree = "<group>";
+		};
+		6DBB868BBC6BA28063B39345 = {
+			isa = PBXGroup;
+			children = (
+				A8DEDBFB4CFD6D6213E45C47 /* Sources */,
+				3835FA7220F4688D9884D792 /* Xcode */,
+				CE313A13B7DC640A646BEDAD /* luros-project.json */,
+				81AC865296542B5439AEDB81 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81AC865296542B5439AEDB81 = {
+			isa = PBXGroup;
+			children = (
+				E32F46372E0AA984376A89EB /* NiceLogXFix.dylib */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		975CC9E0C731AF56F5771A11 = {
+			isa = PBXGroup;
+			children = (
+				0E076794DEB653A3CD9FC0A4 /* substrate.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		A73FB3757933CB3A954B5469 = {
+			isa = PBXGroup;
+			children = (
+				C121E8E563F5C7762B8DFDFF /* libsubstrate.tbd */,
+			);
+			path = roothide;
+			sourceTree = "<group>";
+		};
+		A8DEDBFB4CFD6D6213E45C47 = {
+			isa = PBXGroup;
+			children = (
+				E81B40C7B43649F3D6038CA2 /* Tweak.m */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		ABA2F2C316CB42C5BC01B36C = {
+			isa = PBXGroup;
+			children = (
+				A73FB3757933CB3A954B5469 /* roothide */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2794132113316398340D35A1 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0DCD4A5ED27CF0B96BC6A420;
+			buildPhases = (
+				B6C757494EC6CA0072399A81,
+	EE4077682523C82733815DC6,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NiceLogXFix;
+			productName = NiceLogXFix;
+			productReference = E32F46372E0AA984376A89EB;
+			productType = "com.apple.product-type.library.dynamic";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3B96C1A26CBD36060C5C30B = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+	LastUpgradeCheck = 1540;
+	TargetAttributes = {
+		2794132113316398340D35A1 = {
+			CreatedOnToolsVersion = 15.0;
+		};
+	};
+			};
+			buildConfigurationList = C3FC45A666B07400923CED83;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6DBB868BBC6BA28063B39345;
+			productRefGroup = 81AC865296542B5439AEDB81;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2794132113316398340D35A1,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B6C757494EC6CA0072399A81 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0EE01639D2DE02A1777EC5FA,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		47B16A1367A268304023EE93 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				FRAMEWORK_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Xcode/Support/support/lib/roothide" );
+				HEADER_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Sources", "$(SRCROOT)/Xcode/Support/support/include" );
+				LD_DYLIB_INSTALL_NAME = "@rpath/NiceLogXFix.dylib";
+				LIBRARY_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Xcode/Support/support/lib/roothide" );
+				OTHER_LDFLAGS = ( "$(inherited)", "-framework", Foundation, "-framework", UIKit, "-lsubstrate" );
+				PRODUCT_NAME = NiceLogXFix;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		8E690B08343C964DA3788796 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = ( arm64, arm64e );
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ( "LUROS_BUILD_ID=\"xcode\"", "LUROS_PACKAGE_ID=\"dev.luros.nicelogxfix\"", "LUROS_VERSION=\"0.0.1\"", "LUROS_BOOTSTRAP_ROOTHIDE=1", "LUROS_CONFIGURATION_RELEASE=1" );
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AE1DF00B60369BAA3E9E160B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_ARC = YES;
+				FRAMEWORK_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Xcode/Support/support/lib/roothide" );
+				HEADER_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Sources", "$(SRCROOT)/Xcode/Support/support/include" );
+				LD_DYLIB_INSTALL_NAME = "@rpath/NiceLogXFix.dylib";
+				LIBRARY_SEARCH_PATHS = ( "$(inherited)", "$(SRCROOT)/Xcode/Support/support/lib/roothide" );
+				OTHER_LDFLAGS = ( "$(inherited)", "-framework", Foundation, "-framework", UIKit, "-lsubstrate" );
+				PRODUCT_NAME = NiceLogXFix;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		EFA73C512299E077CDA74256 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = ( arm64, arm64e );
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGNING_ALLOWED = NO;
+				"CODE_SIGNING_ALLOWED[sdk=iphonesimulator*]" = YES;
+				CODE_SIGNING_REQUIRED = NO;
+				"CODE_SIGNING_REQUIRED[sdk=iphonesimulator*]" = YES;
+				CODE_SIGN_IDENTITY = "";
+				"CODE_SIGN_IDENTITY[sdk=iphonesimulator*]" = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ( "LUROS_BUILD_ID=\"xcode\"", "LUROS_PACKAGE_ID=\"dev.luros.nicelogxfix\"", "LUROS_VERSION=\"0.0.1\"", "LUROS_BOOTSTRAP_ROOTHIDE=1", "LUROS_CONFIGURATION_DEBUG=1", "DEBUG=1" );
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0DCD4A5ED27CF0B96BC6A420 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AE1DF00B60369BAA3E9E160B,
+				47B16A1367A268304023EE93,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C3FC45A666B07400923CED83 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFA73C512299E077CDA74256,
+				8E690B08343C964DA3788796,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3B96C1A26CBD36060C5C30B;
+}

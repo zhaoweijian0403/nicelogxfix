@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "projectID": "088c5f18-1406-43ed-8998-3a7c56536f76",
+  "kind": "tweak",
+  "template": {
+    "extensionID": "com.fluoxetine.luros.dev.tweak",
+    "templateID": "objc-hook",
+    "version": "0.1.1",
+    "digest": "sha256:c0147c86ca56c095604d4d32061b787daa5385286e64b87011fd417026d566ae"
+  },
+  "environment": {
+    "toolchain": {
+      "id": "5e959eb7b8190449f555e1da",
+      "digest": "sha256:302a05129b039a9bdf9c91c4e752febd2e27472bcb0e2d585afb2d787f0410ae"
+    },
+    "sdk": {
+      "id": "iphoneos27.0-d19c6254",
+      "digest": "sha256:d19c6254debe3cce50810b8e4cb8e87c8053507423fc73f1501ab73476cf775e"
+    }
+  },
+  "language": "objc",
+  "deploymentTarget": "16.0",
+  "architectures": {
+    "rootless": [
+      "arm64",
+      "arm64e"
+    ],
+    "roothide": [
+      "arm64e"
+    ]
+  },
+  "configurations": {
+    "Debug": {
+      "optimization": "0",
+      "debugInfo": true,
+      "defines": {
+        "DEBUG": "1"
+      }
+    },
+    "Release": {
+      "optimization": "2",
+      "debugInfo": true
+    }
+  },
+  "products": [
+    {
+      "id": "tweak",
+      "type": "dylib",
+      "name": "NiceLogXFix",
+      "sources": [
+        "Sources/*.m"
+      ],
+      "headerSearchPaths": [
+        "Sources"
+      ],
+      "objcARC": true,
+      "frameworks": [
+        "Foundation",
+        "UIKit"
+      ],
+      "libraries": [
+        "substrate"
+      ],
+      "extensionSupport": [
+        {
+          "extension": "com.fluoxetine.luros.dev.tweak",
+          "component": "substrate"
+        }
+      ]
+    }
+  ],
+  "build": {
+    "steps": [
+      {
+        "type": "compile",
+        "product": "tweak"
+      },
+      {
+        "type": "link",
+        "product": "tweak"
+      },
+      {
+        "type": "lipo",
+        "product": "tweak"
+      },
+      {
+        "type": "dsym",
+        "product": "tweak"
+      },
+      {
+        "type": "strip",
+        "product": "tweak",
+        "style": "non-global"
+      },
+      {
+        "type": "sign",
+        "product": "tweak",
+        "identity": "adhoc"
+      }
+    ]
+  },
+  "package": {
+    "id": "dev.luros.nicelogxfix",
+    "name": "NiceLogXFix",
+    "version": "1.0.0",
+    "description": "让 NiceLogX 不再在编辑菜单（自动填充等）崩溃",
+    "icon": "https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png",
+    "author": "Luros User",
+    "section": "Tweaks",
+    "depends": [
+      "mobilesubstrate"
+    ],
+    "layout": [
+      {
+        "path": "/Library/MobileSubstrate/DynamicLibraries/NiceLogXFix.dylib",
+        "product": "tweak"
+      }
+    ],
+    "tweakFilter": {
+      "dylib": "tweak",
+      "classes": [
+        "UIApplication"
+      ]
+    }
+  }
+}
